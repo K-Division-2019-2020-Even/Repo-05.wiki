@@ -6,8 +6,7 @@
 ## some information about land dwelling animals
 
 ### Terrestrial (land-dwelling) Invasive Species are non-native plants, animals and other organisms that evolved to live on the land rather than in aquatic (water) habitats. Terrestrial habitats are simply habitats that are primarily focused on land. From forests to prairies there are many different types of terrestrial habitats. Invasive terrestrial species include plants, animals and other organisms. Terrestrial invasive plants include trees, shrubs, vines, grasses and herbaceous plants. Terrestrial invasive animals include insects, mammals, reptiles, arachnids, birds and nematodes. Other terrestrial invasive organisms include pathogens (disease causing organisms) such as molds, fungus, bacteria and viruses. The following categories have been created in order to make it easier to locate the invasive species in which you are interested.
-![](https://previews.agefotostock.com/previewimage/medibigoff/4ea7c7e440a0789d8d73b84deedc5987/pah-56433962.jpg)
-
+![image](https://previews.agefotostock.com/previewimage/medibigoff/4ea7c7e440a0789d8d73b84deedc5987/pah-56433962.jpg)
 ## The existing solution the problem
 ### _OroBOT, based on an Orobates Pabsti fossil_
 ### Evolutionary biologist John Nyakatura at Humboldt University in Berlin has spent years studying a 290-million-year-old fossil dug up in central Germany’s Bromacker quarry in 2000. The four-legged plant-eater lived before the dinosaurs and fascinates scientists “because of its position on the tree of life,” said Nyakatura. Researchers believe the creature is a “stem amniote” — an early land-dwelling animal that later evolved into modern mammals, birds and reptiles.Scientists believe the first amphibious animals emerged on land 350 million years ago and the first amniotes emerged around 310 million years ago.
@@ -20,3 +19,13 @@
 
 
 [ motion of robot](https://www.youtube.com/watch?v=u2Y0frpVGpA#action=share)
+
+# BADGER’ robot in development to tunnel underground and lay wires and pipes
+### The BADGER (roBot for Autonomous unDerground trenchless opERations) system is currently under development at the Universidad Carlos III de Madrid (UC3M). It is part of a Horizon 2020 research project aimed at developing smarter robotic systems for excavation.
+
+### The Spanish team has been joined by researchers from Germany, Greece, Italy and the UK.
+
+### Although countless different forms of robotic motion have been explored, most robots are only capable of travelling on land (by rolling or walking), through the air or on and through water. This project aims to develop and implement a unique robotic system capable of travelling underground.
+
+### The researchers hope that the BADGER system will be capable of autonomously excavating steep, narrow tunnels in urban environments. It will, the team says, be “distinctly ecological”, allowing sustainable transformation of a congested environment without the need for digging disruptive trenches, or closing off parts of a city for the maintenance work.
+[vedio of the robot](https://www.youtube.com/watch?v=u8bxfCJ_rbA#action=share)
