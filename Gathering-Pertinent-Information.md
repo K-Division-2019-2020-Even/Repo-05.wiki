@@ -16,4 +16,7 @@
 
 ### Nyakatura teamed up with robotics expert Kamilo Melo at the Swiss Federal Institute of Technology in Lausanne to develop a model of how the creature moved. Their results were published on 16 January in the journal Nature.
 ![](https://th.thgim.com/sci-tech/science/koko7n/article26018204.ece/alternates/FREE_435/THJC-ANCIENTANIMALROBOT)
+
+
+
 [ motion of robot](https://www.youtube.com/watch?v=u2Y0frpVGpA#action=share)
