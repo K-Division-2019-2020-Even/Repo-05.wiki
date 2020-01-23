@@ -6,3 +6,12 @@
 ## some information about land dwelling animals
 
 ### Terrestrial (land-dwelling) Invasive Species are non-native plants, animals and other organisms that evolved to live on the land rather than in aquatic (water) habitats. Terrestrial habitats are simply habitats that are primarily focused on land. From forests to prairies there are many different types of terrestrial habitats. Invasive terrestrial species include plants, animals and other organisms. Terrestrial invasive plants include trees, shrubs, vines, grasses and herbaceous plants. Terrestrial invasive animals include insects, mammals, reptiles, arachnids, birds and nematodes. Other terrestrial invasive organisms include pathogens (disease causing organisms) such as molds, fungus, bacteria and viruses. The following categories have been created in order to make it easier to locate the invasive species in which you are interested.
+![](https://previews.agefotostock.com/previewimage/medibigoff/4ea7c7e440a0789d8d73b84deedc5987/pah-56433962.jpg)
+
+## The existing solution the problem
+### _OroBOT, based on an Orobates Pabsti fossil_
+### Evolutionary biologist John Nyakatura at Humboldt University in Berlin has spent years studying a 290-million-year-old fossil dug up in central Germany’s Bromacker quarry in 2000. The four-legged plant-eater lived before the dinosaurs and fascinates scientists “because of its position on the tree of life,” said Nyakatura. Researchers believe the creature is a “stem amniote” — an early land-dwelling animal that later evolved into modern mammals, birds and reptiles.Scientists believe the first amphibious animals emerged on land 350 million years ago and the first amniotes emerged around 310 million years ago.
+
+### The fossil, called Orabates pabsti, is a “beautifully preserved and articulated skeleton,” said Nyakatura. What’s more, scientists have previously identified fossilized footprints left by the 3-foot-long (90 cm) creature.
+
+### Nyakatura teamed up with robotics expert Kamilo Melo at the Swiss Federal Institute of Technology in Lausanne to develop a model of how the creature moved. Their results were published on 16 January in the journal Nature.
