@@ -29,3 +29,4 @@
 
 ### The researchers hope that the BADGER system will be capable of autonomously excavating steep, narrow tunnels in urban environments. It will, the team says, be “distinctly ecological”, allowing sustainable transformation of a congested environment without the need for digging disruptive trenches, or closing off parts of a city for the maintenance work.
 [vedio of the robot](https://www.youtube.com/watch?v=u8bxfCJ_rbA#action=share)
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/dfgh.jpg)
