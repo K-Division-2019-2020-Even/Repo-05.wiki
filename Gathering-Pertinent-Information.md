@@ -30,3 +30,19 @@
 ### The researchers hope that the BADGER system will be capable of autonomously excavating steep, narrow tunnels in urban environments. It will, the team says, be “distinctly ecological”, allowing sustainable transformation of a congested environment without the need for digging disruptive trenches, or closing off parts of a city for the maintenance work.
 [vedio of the robot](https://www.youtube.com/watch?v=u8bxfCJ_rbA#action=share)
 ![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/dfgh.jpg)
+
+# Snake Robot Ready to Go On Watch in the Deep Seas
+### A snake robot will soon be relieving divers and mini-subs in the North Sea. But first researchers have to test its mettle in the Trondheim Fjord.
+
+### The Åsgard oil and gas field off the Norwegian coast is between 240 and 310 metres deep. The oilfield is among the largest developments on the Norwegian shelf, with numerous wells and a lot of extraction equipment on the seabed.
+
+### This equipment needs to be monitored and maintained, which is no simple matter. So snake robots have been developed to assist as smart inspectors and repairers. Before the snake robots are sent down into the depths of the Åsgard field, they will be spending a few weeks at a depth of 360 meters in the Trondheim Fjord as a final test before heading out to work.
+
+### 17 North Sea divers died, several hundred injured
+
+### If we turn the clock back a few decades to Norway’s early years as an oil-producing nation, documentaries such as the Norwegian Broadcasting Corporation’s series “Lykkeland” (Happy land) show divers being lowered into the depths to inspect and repair installations on the seabed. It didn’t always go well.
+
+### Through the 1960s, 70s and 80s, 17 divers lost their lives in operations like these in the Norwegian sector of the North Sea. Several hundred people were injured for life.
+
+### In the 1990s, remote-controlled underwater vehicles (ROVs) began to take over some of the divers’ inspection and mechanical tasks in the North Sea. The new generation of snake robots will further improve safety and reduce exposing divers to risk.
+![](https://cdn.trendhunterstatic.com/phpthumbnails/398/398153/398153_8_600.jpeg)
