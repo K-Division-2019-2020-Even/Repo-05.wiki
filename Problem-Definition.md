@@ -17,4 +17,30 @@ ____
 |10. What should be the speed of the bot?| 20cm per 15 minutes| Constraint|
 |11.What is the preferred budget for this bot?| Maximum of 3000 Rs| Constraint| 
 
+# 1.2 Basic Survey and requirements 
 
+|Observations from the survey| Requirements|
+|----------|----------|
+|1. Weight of the machine| It should be easy and convenient to carry|
+|2. No. of operations| The machine should work fine for at-least 8 to 10 attempts|
+|3. Cost | Machine should be built with minimum budget|
+|4. Materials to be used| Materials used to build must be non-toxic and light weight|
+
+# 1.3 Identifying Client's Objectives-
+_Step 1: Prepare a list of design objectives_
+|Sl.no.|Objectives|
+|----------|----------|
+|1|Do you want the bot to be semi-automatic or manual|
+|2|Do you want the bot to be user friendly and easily controllable?|
+
+# 1.4 Identify constraints
+Step 1: Prepare a list of design constraints
+
+|Sl.no|Constraints|
+|----------|----------|
+|1|What should be the size of the bot?|
+|2|What should be the weight of the bot?| 
+|3|How much percent of the bot should be covered with sand|
+|4|How long should the bot function continuously?|
+|5|What should be the speed of the bot?|
+|6|What is the preferred budget for this bot?|
