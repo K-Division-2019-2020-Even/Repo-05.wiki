@@ -49,9 +49,26 @@
 # some images of diy projects
 ![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/actuators.jpg?raw=true)
 ![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/1.jpg?raw=true)
-![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/land%20dwelling.jpg?raw=true)
+![](https://gitithub.com/K-Division-2019-2020-Even/Repo-05/blob/master/land%20dwelling.jpg?raw=true)
 #  What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 ## Arduino Mega 2560
-# The microcontroller board like “Arduino Mega” depends on the ATmega2560 microcontroller. It includes digital input/output pins-54, where 16 pins are analog inputs, 14 are used like PWM outputs hardware serial ports (UARTs) – 4, a crystal oscillator-16 MHz, an ICSP header, a power jack, a USB connection, as well as an RST button. This board mainly includes everything which is essential for supporting the microcontroller. So, the power supply of this board can be done by connecting it to a PC using a USB cable, or battery or an AC-DC adapter. This board can be protected from the unexpected electrical discharge by placing a base plate.
-# The pin configuration of this Arduino mega 2560 board is shown below. Every pin of this board comes by a particular function which is allied with it. All analog pins of this board can be used as digital I/O pins. By using this board, the Arduino mega projected can be designed. These boards offer flexible work memory space is the more & processing power that permits to work with different types of sensors without delay. When we compare with other types of Arduino boards, these boards are physically superior.`
+###  The microcontroller board like “Arduino Mega” depends on the ATmega2560 microcontroller. It includes digital input/output pins-54, where 16 pins are analog inputs, 14 are used like PWM outputs hardware serial ports (UARTs) – 4, a crystal oscillator-16 MHz, an ICSP header, a power jack, a USB connection, as well as an RST button. This board mainly includes everything which is essential for supporting the microcontroller. So, the power supply of this board can be done by connecting it to a PC using a USB cable, or battery or an AC-DC adapter. This board can be protected from the unexpected electrical discharge by placing a base plate.
+### The pin configuration of this Arduino mega 2560 board is shown below. Every pin of this board comes by a particular function which is allied with it. All analog pins of this board can be used as digital I/O pins. By using this board, the Arduino mega projected can be designed. These boards offer flexible work memory space is the more & processing power that permits to work with different types of sensors without delay. When we compare with other types of Arduino boards, these boards are physically superior.`
 ![](https://www.elprocus.com/wp-content/uploads/arduino-mega-2560-board-pin-diagram.jpg)`
+## ir sensor module
+### IR Infrared Obstacle Avoidance Sensor Module has a pair of infrared transmitting and receiving tubes. When the transmitted light waves are reflected back, the reflected IR waves will be received by the receiver tube. The onboard comparator circuitry does the processing and the green indicator LED comes to life.
+### The module features a 3 wire interface with Vcc, GND and an OUTPUT pin on its tail. It works fine with 3v3 to 5V levels. Upon hindrance/reflectance, the output pin gives out a digital signal (a low-level signal). The onboard preset helps to fine tune the range of operation, effective distance range is 2cm to 80cm.
+## Features:
+### Onboard detection indication
+### Effective distance range of 2cm to 80cm
+### A preset knob to fine-tune distance range
+### There is an obstacle, the green indicator light on the circuit board
+### Detection distance: 2 ~ 30cm
+### Detection angle: 35 °
+### Comparator chip: LM393
+### 3mm screw holes for easy mounting
+### Dimensions: 48 x 14 x 8 mm (LxWxH)
+### Weight: 3gm
+![](https://resources.robokits.co.in/wp-content/uploads/2017/09/ir-infrared-obstacle-avoidance-sensor-module-arduino-surfnshopstore-1704-27-surfnshopstore@5.jpg)
+## stepper motor
+### 
