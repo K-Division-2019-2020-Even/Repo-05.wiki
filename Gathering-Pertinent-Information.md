@@ -71,4 +71,5 @@
 ### Weight: 3gm
 ![](https://resources.robokits.co.in/wp-content/uploads/2017/09/ir-infrared-obstacle-avoidance-sensor-module-arduino-surfnshopstore-1704-27-surfnshopstore@5.jpg)
 ## stepper motor
-### 
+### A stepper motor, also known as step motor or stepping motor, is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/StepperMotor.gif/200px-StepperMotor.gif)
