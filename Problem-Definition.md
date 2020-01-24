@@ -1,8 +1,8 @@
 # Need statement-
-### Lizards, snakes, spiders which live in arid sandy areas protect themselves from predators by digging themselves in sand. An insect and reptile museum wishes to mimic this action through a robot.
+### __Lizards, snakes, spiders which live in arid sandy areas protect themselves from predators by digging themselves in sand. An insect and reptile museum wishes to mimic this action through a robot.__
 
 # 1.1 Question and answer
-
+____
 |Questions | Answer | Objective/Function/Constraint|
 |----------|----------|----------|
 |1.What is the function of the bot?| To dwell the land| Function|
@@ -13,4 +13,8 @@
 |6.Do you want the bot to be user friendly and easily controllable?|Yes| Objective|
 |7.Should the bot detect the obstacles in its way?| Yes|Function|
 |8.How long should the bot function continuously?| For minimum of 3 hours| Constraint|
-|9.Where do you want the sand to be 
+|9.Where do you want the sand to be displaced after dwelling?| On itself| Function|
+|10. What should be the speed of the bot?| 20cm per 15 minutes| Constraint|
+|11.What is the preferred budget for this bot?| Maximum of 3000 Rs| Constraint| 
+
+
