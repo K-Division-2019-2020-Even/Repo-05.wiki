@@ -47,3 +47,5 @@
 ### In the 1990s, remote-controlled underwater vehicles (ROVs) began to take over some of the divers’ inspection and mechanical tasks in the North Sea. The new generation of snake robots will further improve safety and reduce exposing divers to risk.
 ![](https://cdn.trendhunterstatic.com/phpthumbnails/398/398153/398153_8_600.jpeg)
 # some images of diy projects
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/actuators.jpg?raw=true)
+
