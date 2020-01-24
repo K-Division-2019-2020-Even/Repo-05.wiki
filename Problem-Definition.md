@@ -27,7 +27,8 @@ ____
 |4. Materials to be used| Materials used to build must be non-toxic and light weight|
 
 # 1.3 Identifying Client's Objectives-
-_Step 1: Prepare a list of design objectives_
+Step 1: Prepare a list of design objectives
+
 |Sl.no.|Objectives|
 |----------|----------|
 |1|Do you want the bot to be semi-automatic or manual|
@@ -44,3 +45,12 @@ Step 1: Prepare a list of design constraints
 |4|How long should the bot function continuously?|
 |5|What should be the speed of the bot?|
 |6|What is the preferred budget for this bot?|
+
+# 1.5 Establish Functions
+Step 1: Prepare a list of design functions
+
+|Sl.no| Functions|
+|----------|----------|
+|1|What is the function of the bot?|
+|2|Should the bot detect the obstacles in its way?|
+|3|Where do you want the sand to be displaced after dwelling?|
