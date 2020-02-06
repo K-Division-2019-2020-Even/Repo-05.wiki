@@ -53,6 +53,7 @@ Direct Current (DC) motor is a rotating electrical device that converts direct c
 ## Stepper motor
 A stepper motor, also known as step motor or stepping motor, is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
+## 5.Make sure that the information you collect are recent enough.
 |Sl.no|Components/parts used|Mechanism /principle identified|Links|
 |-----|---------------------|-------------------------------|-----|
 ||Electronics/Mechanical|||		
