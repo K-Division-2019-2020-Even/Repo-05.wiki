@@ -109,8 +109,11 @@ The ground auger is widely used for planting digging in the seedling garden gree
 ## Earth Movers-
 An earth mover is a piece of construction equipment that moves dirt, debris and other materials around a work site. Since different jobs call for different types of earth moving, there are several different types of earthmoving equipment with various types of blades, scoops and buckets.
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/earth%20mover.jpg)
+
 ## Robotic Fish-
 A robot fish is a type of bionic robot, which has the shape and locomotion of a living fish. Since the Massachusetts Institute of Technology first published research on them in 1989, there have been more than 400 articles published about robot fish. According to these reports, approximately 40 different types of robot fish have been built, with 30 designs having only the capability to flip and drift in water.
+
 
 ## 8.Calculate cost estimation for the existing solution.
 |Sl.no.|Parts|Cost|
