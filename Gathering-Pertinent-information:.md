@@ -81,6 +81,85 @@ Although countless different forms of robotic motion have been explored, most ro
 The researchers hope that the BADGER system will be capable of autonomously excavating steep, narrow tunnels in urban environments. It will, the team says, be “distinctly ecological”, allowing sustainable transformation of a congested environment without the need for digging disruptive trenches, or closing off parts of a city for the maintenance work.
 
 
+References-
+1.	https://eandt.theiet.org/content/articles/2017/06/badger-robot-in-development-to-tunnel-underground-and-lay-wires-and-pipes/
+2.	https://www.youtube.com/watch?v=hwEawpw01-s
+
+7.	Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+
+Remote controlled Car-
+Radio-controlled cars (or RC cars for short) are miniature model cars or trucks that can be controlled from a distance using a specialized transmitter or remote. The term "R/C" has been used to mean both "remote controlled" and "radio controlled", where "remote controlled" includes vehicles that are controlled by radio, infrared or a physical wire connection (the latter is now obsolete). Common use of "RC" today usually refers only to vehicles controlled by radio, and this article focuses on radio-controlled vehicles only.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Walking robot-
+        A leg mechanism (walking mechanism) is a mechanical system designed to provide propulsive force by intermittent frictional contact with the ground. This is in contrast with wheels or continuous tracks which are intended to maintain continuous frictional contact with the ground. Mechanical legs are linkages that can have one or more actuators, and can perform simple planar or complex motion. Compared to a wheel, a leg mechanism is potentially better fitted to uneven terrain, as it can step over obstacles.
+
+
+
+ 
+Land digger machine/ Ground auger-
+The ground auger is widely used for planting digging in the seedling garden greening projects on slope, sand, and hard land, the peripheral unearthed of digging up big trees, digging holes of fence buried pile, fertilization burrowed of fruit trees, interfiling and weeding of landscaping projects, etc.
+
+
+
+
+
+
+
+
+
+
+
+Earth Movers-
+An earth mover is a piece of construction equipment that moves dirt, debris and other materials around a work site. Since different jobs call for different types of earth moving, there are several different types of earthmoving equipment with various types of blades, scoops and buckets.
+
+ 
+Robotic Fish-
+A robot fish is a type of bionic robot, which has the shape and locomotion of a living fish. Since the Massachusetts Institute of Technology first published research on them in 1989, there have been more than 400 articles published about robot fish. According to these reports, approximately 40 different types of robot fish have been built, with 30 designs having only the capability to flip and drift in water.
+
+
+
+
+
+
+
+
+
+
+
+8.	Calculate cost estimation for the existing solution.
+Sl.no.	Parts	Cost
+1	Arduino & USB	768
+2	Stepper motor	236
+3	Servo motor	200
+4	Motor driver	159
+5	Other components	850
+	Total	2213
+
+
+
+
+
+
 
 
 
