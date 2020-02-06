@@ -10,6 +10,8 @@ Researchers today are similarly using tracks caught in stone to recreate a creat
 ## Pleurobot-
 Pleurobot is the new salamander-like robot Pleurobot. Contrary to our previous bio-inspired approaches, in this new approach we make use of the recent advances in cineradiography to benefit from the advantages that a biomimetic design can offer.
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/pseudobot.jpg)
+
 ## Snake Robot Ready to Go On Watch in the Deep Seas-
 A snake robot will soon be relieving divers and mini-subs in the North Sea. But first researchers have to test its mettle in the Trondheim Fjord.The Åsgard oil and gas field off the Norwegian coast is between 240 and 310 metres deep. The oilfield is among the largest developments on the Norwegian shelf, with numerous wells and a lot of extraction equipment on the seabed.
 
