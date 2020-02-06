@@ -53,6 +53,25 @@ Direct Current (DC) motor is a rotating electrical device that converts direct c
 ## Stepper motor
 A stepper motor, also known as step motor or stepping motor, is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
+|Sl.no|Components/parts used|Mechanism /principle identified|Links|
+|-----|---------------------|-------------------------------|-----|
+||Electronics/Mechanical|||		
+|1|Arduino mega|Arduino is an open source microcontroller which can be programmed|https://www.arduino.cc/en/guide/introduction|
+|2|DC motor|electrical machine which converts electrical energy into mechanical energy Chassis|https://www.mpoweruk.com/motorsdc.htm|
+|3|Servo motor|A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|https://circuitdigest.com/article/servo-motor-basics|
+|4|Stepper motors|Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|https://www.freetronics.com.au/products/stepduino-stepper-motor-controller#.XikxdcgzZPY|
+|5|Stepper motor driver ULN2003|to drive high current loads using digital logic circuits like arduino	|https://e-radionica.com/en/blog/how-to-use-stepper-motor-and-uln2003-driver/|
+|6|Circuit Board|Base plate insulating material separated from the conductive copper foil surface layer.|https://science.howstuffworks.com/environmental/energy/circuit5.htm|
+
+### 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+
+### Scorpion Hexapod
+The robotic scorpion was designed to be as reproducible, modular and adaptable as possible, being produced strictly using digital production techniques and off-the-shelf parts. These production techniques ensure that the robot and all its components become easy to reproduce and adapt, making it possible for everybody to build their own hexapod robot or optimize the robot in future work.
+
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image3.png)
+
+
 
 
 
