@@ -98,13 +98,15 @@ An earth mover is a piece of construction equipment that moves dirt, debris and 
 A robot fish is a type of bionic robot, which has the shape and locomotion of a living fish. Since the Massachusetts Institute of Technology first published research on them in 1989, there have been more than 400 articles published about robot fish. According to these reports, approximately 40 different types of robot fish have been built, with 30 designs having only the capability to flip and drift in water.
 
 ## 8.Calculate cost estimation for the existing solution.
-Sl.no.	Parts	Cost
-1	Arduino & USB	768
-2	Stepper motor	236
-3	Servo motor	200
-4	Motor driver	159
-5	Other components	850
-	Total	2213
+|Sl.no.|Parts|Cost|
+|------|-----|----|
+|1|Arduino & USB|768|
+|2|Stepper motor|236|
+|3|Servo motor|200|
+|4|Motor driver|159|````
+|5|Other components|850|
+||Total|2213||	
+
 
 
 
