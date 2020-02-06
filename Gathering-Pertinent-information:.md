@@ -80,6 +80,8 @@ The Spanish team has been joined by researchers from Germany, Greece, Italy and 
 Although countless different forms of robotic motion have been explored, most robots are only capable of travelling on land (by rolling or walking), through the air or on and through water. This project aims to develop and implement a unique robotic system capable of travelling underground.
 The researchers hope that the BADGER system will be capable of autonomously excavating steep, narrow tunnels in urban environments. It will, the team says, be “distinctly ecological”, allowing sustainable transformation of a congested environment without the need for digging disruptive trenches, or closing off parts of a city for the maintenance work.
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/mech.jpg)
+
 
 
 References-
