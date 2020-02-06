@@ -94,6 +94,8 @@ References-
 ## Remote controlled Car-
 Radio-controlled cars (or RC cars for short) are miniature model cars or trucks that can be controlled from a distance using a specialized transmitter or remote. The term "R/C" has been used to mean both "remote controlled" and "radio controlled", where "remote controlled" includes vehicles that are controlled by radio, infrared or a physical wire connection (the latter is now obsolete). Common use of "RC" today usually refers only to vehicles controlled by radio, and this article focuses on radio-controlled vehicles only.
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/car.jpg)
+
 ## Walking robot-
 A leg mechanism (walking mechanism) is a mechanical system designed to provide propulsive force by intermittent frictional contact with the ground. This is in contrast with wheels or continuous tracks which are intended to maintain continuous frictional contact with the ground. Mechanical legs are linkages that can have one or more actuators, and can perform simple planar or complex motion. Compared to a wheel, a leg mechanism is potentially better fitted to uneven terrain, as it can step over obstacles.
 
