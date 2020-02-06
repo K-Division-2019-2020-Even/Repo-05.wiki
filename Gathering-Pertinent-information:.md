@@ -85,8 +85,8 @@ The researchers hope that the BADGER system will be capable of autonomously exca
 
 
 References-
-1.	https://eandt.theiet.org/content/articles/2017/06/badger-robot-in-development-to-tunnel-underground-and-lay-wires-and-pipes/
-2.	https://www.youtube.com/watch?v=hwEawpw01-s
+1.https://eandt.theiet.org/content/articles/2017/06/badger-robot-in-development-to-tunnel-underground-and-lay-wires-and-pipes/
+2.https://www.youtube.com/watch?v=hwEawpw01-s
 
 
 ## 7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
@@ -103,6 +103,8 @@ A leg mechanism (walking mechanism) is a mechanical system designed to provide p
 
 ## Land digger machine/ Ground auger-
 The ground auger is widely used for planting digging in the seedling garden greening projects on slope, sand, and hard land, the peripheral unearthed of digging up big trees, digging holes of fence buried pile, fertilization burrowed of fruit trees, interfiling and weeding of landscaping projects, etc.
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/drilling.jpg)
 
 ## Earth Movers-
 An earth mover is a piece of construction equipment that moves dirt, debris and other materials around a work site. Since different jobs call for different types of earth moving, there are several different types of earthmoving equipment with various types of blades, scoops and buckets.
