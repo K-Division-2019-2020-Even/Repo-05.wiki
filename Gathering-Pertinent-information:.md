@@ -11,7 +11,7 @@ Pleurobot is the new salamander-like robot Pleurobot. Contrary to our previous b
 ## Snake Robot Ready to Go On Watch in the Deep Seas-
 A snake robot will soon be relieving divers and mini-subs in the North Sea. But first researchers have to test its mettle in the Trondheim Fjord.The Åsgard oil and gas field off the Norwegian coast is between 240 and 310 metres deep. The oilfield is among the largest developments on the Norwegian shelf, with numerous wells and a lot of extraction equipment on the seabed.
 
-## 2. Have you gone through any DIY projects?
+## 3. Have you gone through any DIY projects?
 Yes we have gone through various DIY projects and here are the following-
 
 1.https://www.instructables.com/id/Critter-3D-Printed-Crawling-Arduino-Robot/
@@ -71,6 +71,15 @@ The robotic scorpion was designed to be as reproducible, modular and adaptable a
 
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image3.png)
+
+## 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation
+
+## BADGER’ robot in development to tunnel underground and lay wires and pipes-
+The BADGER (roBot for Autonomous unDerground trenchless opERations) system is currently under development at the Universidad Carlos III de Madrid (UC3M). It is part of a Horizon 2020 research project aimed at developing smarter robotic systems for excavation.
+The Spanish team has been joined by researchers from Germany, Greece, Italy and the UK.
+Although countless different forms of robotic motion have been explored, most robots are only capable of travelling on land (by rolling or walking), through the air or on and through water. This project aims to develop and implement a unique robotic system capable of travelling underground.
+The researchers hope that the BADGER system will be capable of autonomously excavating steep, narrow tunnels in urban environments. It will, the team says, be “distinctly ecological”, allowing sustainable transformation of a congested environment without the need for digging disruptive trenches, or closing off parts of a city for the maintenance work.
+
 
 
 
