@@ -3,4 +3,4 @@
 Search through internet, YouTube videos, journals, patents, books, local shops and online      sites and collect information about existing products.
 ## 2. What are the existing solutions for the problem?	
 ## Orobot-
-Researchers today are similarly using tracks caught in stone to recreate a creature that lived 300 million years ago. In a new study published Jan. 16 in nature, John Nyakatura and his co-authors use technology more powerful than Holmes’ magnifying glass to learn how our distant ancestors performed one the most basic activities passed down to us.   
+Researchers today are similarly using tracks caught in stone to recreate a creature that lived 300 million years ago. In a new study published Jan. 16 in nature, John Nyakatura and his co-authors use technology more powerful than Holmes’ magnifying glass to learn how our distant ancestors performed one the most basic activities passed down to us.
