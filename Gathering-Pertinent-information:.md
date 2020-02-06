@@ -99,6 +99,8 @@ Radio-controlled cars (or RC cars for short) are miniature model cars or trucks 
 ## Walking robot-
 A leg mechanism (walking mechanism) is a mechanical system designed to provide propulsive force by intermittent frictional contact with the ground. This is in contrast with wheels or continuous tracks which are intended to maintain continuous frictional contact with the ground. Mechanical legs are linkages that can have one or more actuators, and can perform simple planar or complex motion. Compared to a wheel, a leg mechanism is potentially better fitted to uneven terrain, as it can step over obstacles.
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/walking%20bot.jpg)
+
 ## Land digger machine/ Ground auger-
 The ground auger is widely used for planting digging in the seedling garden greening projects on slope, sand, and hard land, the peripheral unearthed of digging up big trees, digging holes of fence buried pile, fertilization burrowed of fruit trees, interfiling and weeding of landscaping projects, etc.
 
