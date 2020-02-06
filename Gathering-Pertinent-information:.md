@@ -13,7 +13,48 @@ A snake robot will soon be relieving divers and mini-subs in the North Sea. But 
 
 ## 2. Have you gone through any DIY projects?
 Yes we have gone through various DIY projects and here are the following-
-1.
+
+1.https://www.instructables.com/id/Critter-3D-Printed-Crawling-Arduino-Robot/
+
+2.https://www.clementoni.com/en/61778-walking-bot/
+
+3.https://science.howstuffworks.com/robot2.htm
+
+4.https://www.youtube.com/watch?v=TFkUan5Uujs
+
+5.https://medium.com/@ReachRobotics/biomimicry-in-robot-design-natures-perfect-answer-976814a43aad
+
+6.https://create.arduino.cc/projecthub/projects/tags/animals
+
+7.https://www.wired.com/2008/03/how-to-make-a-r/
+
+8.https://www.geeky-gadgets.com/diy-crawling-robot-project-16-11-2018/
+
+9.https://www.instructables.com/id/STEGObot-Stegosaurus-Robot/
+
+10.https://www.hackster.io/nategri/nematoduino-99f2a6
+
+11.https://phys.org/news/2018-06-robot-mimics-animalsand-youd.html
+
+12.http://chaoticvoltage.blogspot.com/2016/12/walter-arduino-insect-robot.html
+
+13.https://www.youtube.com/watch?v=k_vKkxIKO00
+
+14.https://www.youtube.com/watch?v=bmoGfBe63ZA
+
+## 4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+## Arduino
+Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards ('shields') or breadboards (For prototyping) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers can be programmed using C and C++ programming languages. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project.
+## IR sensor
+IR sensor consists of an IR LED and an IR Photodiode; together they are called as Photo – Coupler or Opto – Coupler. When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver.
+## Direct Current (DC) motor
+Direct Current (DC) motor is a rotating electrical device that converts direct current, of electrical energy, into mechanical energy. An Inductor (coil) inside the DC motor produces a magnetic field that creates rotary motion as DC voltage is applied to its terminal. Inside the motor is an iron shaft, wrapped in a coil of wire. This shaft contains two fixed, North and South, magnets on both sides which causes both a repulsive and attractive force, in turn, producing torque. ISL Products designs and manufactures both brushed DC motors and brushless DC motors
+
+## Stepper motor
+A stepper motor, also known as step motor or stepping motor, is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
+
+
+
 
 
 
