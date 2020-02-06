@@ -34,6 +34,8 @@ Step 1: Prepare a list of design objectives
 |1|Do you want the bot to be semi-automatic or manual|
 |2|Do you want the bot to be user friendly and easily controllable?|
 
+**Problem definition 1.1**- Design a semi-automatic land dwelling bot which is user friendly and also easily controllable.
+
 # 1.4 Identify constraints
 Step 1: Prepare a list of design constraints
 
@@ -46,6 +48,8 @@ Step 1: Prepare a list of design constraints
 |5|What should be the speed of the bot?|
 |6|What is the preferred budget for this bot?|
 
+****Problem definition 1.2****-The bot should not exceed the length of 50 centimeters and can have a maximum weight of 2 kilograms. The system must cover about 20-30% of its body in the sand. The system must be able to function without interruption for a minimum of 3 hours with a rate of speed of 20 centimeters per 15 minutes and also the budget of the system should not exceed 3000 rupees.   
+
 # 1.5 Establish Functions
 Step 1: Prepare a list of design functions
 
@@ -54,3 +58,6 @@ Step 1: Prepare a list of design functions
 |1|What is the function of the bot?|
 |2|Should the bot detect the obstacles in its way?|
 |3|Where do you want the sand to be displaced after dwelling?|
+
+# Problem definition 1.3-
+Design an semi-automatic land dwelling bot which is user friendly and easily controllable.The bot should not exceed the length of 50 centimeters and can have a maximum weight of 2 kilograms. The system must cover about 20-30% of its body in the sand. The system must be able to function without interruption for a minimum of 3 hours with a rate of speed of 20 centimeters per 15 minutes and also the budget of the system should not exceed 3000 rupees. The system should dwell into the sand and must be able to detect the obstacles on its way and should pour the sand on itself
