@@ -23,12 +23,12 @@
 
 
 
-## 2.5 Concept Generation
+# 2.5 Concept Generation
 ### 2.5.1 Concept-1
 ### 2.5.2 Concept-2
 ### 2.5.3 Concept-3
 ### 2.5.4 Concept-4
-## 2.6 Concept selection
+# 2.6 Concept selection
 ### 2.6.1 Weightage to Objective
 |Objective|Weightage|
 |---------|---------|
