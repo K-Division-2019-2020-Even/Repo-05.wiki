@@ -18,8 +18,7 @@
 
 # 2.4 Morphological Chart-
 
-
-
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/2020-02-07%20(2).jpg)
 
 # 2.5 Concept Generation
 ### 2.5.1 Concept-1
