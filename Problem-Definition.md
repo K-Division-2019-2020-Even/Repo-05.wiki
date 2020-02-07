@@ -15,7 +15,7 @@ ____
 |8.How long should the system function continuously?| For minimum of 3 hours| Constraint|
 |9.Where do you want the sand to be displaced after dwelling?| On itself| Function|
 |10. What should be the speed of the system?| 20cm per 15 minutes| Constraint|
-|11.What is the preferred budget for this system?| Maximum of 3000 Rs| Constraint| 
+|11.What is the preferred budget for this system?| Maximum of 4000 Rs| Constraint| 
 
 # 1.2 Basic Survey and requirements 
 
@@ -60,4 +60,4 @@ Step 1: Prepare a list of design functions
 |3|Where do you want the sand to be displaced after dwelling?|
 
 # Problem definition 1.3-
-Design an semi-automatic land dwelling system which is user friendly and easily controllable.The system should not exceed the length of 50 centimeters and can have a maximum weight of 2 kilograms. The system must cover about 20-30% of its body in the sand. The system must be able to function without interruption for a minimum of 3 hours with a rate of speed of 20 centimeters per 15 minutes and also the budget of the system should not exceed 3000 rupees. The system should dwell into the sand and must be able to detect the obstacles on its way and should pour the sand on itself
+Design an semi-automatic land dwelling system which is user friendly and easily controllable.The system should not exceed the length of 50 centimeters and can have a maximum weight of 2 kilograms. The system must cover about 20-30% of its body in the sand. The system must be able to function without interruption for a minimum of 3 hours with a rate of speed of 20 centimeters per 15 minutes and also the budget of the system should not exceed 4000 rupees. The system should dwell into the sand and must be able to detect the obstacles on its way and should pour the sand on itself
