@@ -67,11 +67,11 @@
 ||Durability|0|It's quite durable as it has 6 legs that move continuously which makes it quite stable.|
 ||Dwelling Capacity|+|6 DC motors contribute to the high cost of the machine.|
 |Concept-4||||
-||appearance|-||
-||power consumption|+||
-||cost|+||
-||Durability|0||
-||Dwelling Capacity|-||
+||appearance|-|There is no proper casing for the concept 4 which does not make it attractive|
+||power consumption|+|Due to less weight of the system, it consumes less power as compared to the datum which is heavier.|
+||cost|+|The datum uses 3D printing for casing which makes it costlier than the concept 4.|
+||Durability|0|Both the systems are equally durable.|
+||Dwelling Capacity|-|The penetration capability of the concept 4 is lesser than that of the datum.|
 
 
 
