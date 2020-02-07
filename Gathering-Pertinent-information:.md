@@ -118,12 +118,12 @@ A robot fish is a type of bionic robot, which has the shape and locomotion of a 
 ## 8.Calculate cost estimation for the existing solution.
 |Sl.no.|Parts|Cost|
 |------|-----|----|
-|1|Arduino & USB|768|
-|2|Stepper motor|236|
-|3|Servo motor|200|
-|4|Motor driver|159|````
-|5|Other components|850|
-||Total|2213||	
+|1|Arduino & USB|890|
+|2|Stepper motor|160|
+|3|Servo motor|640|
+|4|Casing|1000|````
+|5|Other components|500|
+||Total|3200||	
 
 
 
