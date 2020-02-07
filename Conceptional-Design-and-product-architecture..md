@@ -12,6 +12,14 @@
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/function%20chart.jpg)
 
+# 2.3 Function Clustering-
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/function%20cluster.jpg)
+
+# 2.4 Morphological Chart-
+
+
+
 
 ## 2.5 Concept Generation
 ### 2.5.1 Concept-1
