@@ -65,7 +65,7 @@
 ||power consumption|-|The system uses 4 servo motors and 1 stepper motor where the datum design uses 4 servo motors. hence power consumption is more for this design system.|
 ||cost|0|Both the design have an equal cost estimate. |
 ||Durability|0|Both are equally durable.|
-||Dwelling Capacity|+|6 DC motors contribut.|
+||Dwelling Capacity|+|The distance between the ground and the system is more in the datum compared to the concept 3 design and hence design 3 dwells more easily.|
 |Concept-4||||
 ||Appearance|-|There is no proper casing for the concept 4 which does not make it attractive|
 ||Power consumption|+|Due to less weight of the system, it consumes less power as compared to the datum which is heavier.|
