@@ -8,7 +8,9 @@
 |5.|Penetrating its body into the sand|
 |6.|Dwelling in sand|
 
-#2.2 Function Chart-
+# 2.2 Function Chart-
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/function%20chart.jpg)
 
 
 ## 2.5 Concept Generation
