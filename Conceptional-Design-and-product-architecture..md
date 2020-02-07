@@ -29,21 +29,21 @@
 ### 2.6.1 Weightage to Objective
 |Objective|Weightage|
 |---------|---------|
-|appearance|5|
-|power consumption|6|
-|cost|3|
+|Appearance|5|
+|Power consumption|6|
+|Post|3|
 |Durability|4|
-|dwelling capacity|8|
+|Dwelling capacity|8|
 ### 2.6.2 Pugh Chart
 |Objective|Concept-1|Concept-2|Concept-3|Concept-4|
 |---------|---------|---------|---------|---------|
-|appearance|Datum|-|++|-|
-|power consumption|Datum|--|-|+|
-|cost|Datum|--|0|+|
+|Appearance|Datum|-|++|-|
+|Power consumption|Datum|--|-|+|
+|Cost|Datum|--|0|+|
 |Durability|Datum|+|0|0|
-|dwelling capacity|Datum|+|++|-|
-|+score|0|12|26|9|
-|-score|0|-23|-6|-10|
+|Dwelling capacity|Datum|+|++|-|
+|+Score|0|12|26|9|
+|-Score|0|-23|-6|-10|
 |Total|0|-11|+20|-1|
 
 
