@@ -35,6 +35,8 @@
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/Lizard%20robot.jpeg)
 ### 2.5.4 Concept-4
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/uni.jpeg)
 # 2.6 Concept selection
 ### 2.6.1 Weightage to Objective
 |Objective|Weightage|
