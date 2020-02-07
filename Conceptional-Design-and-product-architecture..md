@@ -62,10 +62,10 @@
 ||Dwelling capacity|+|The piston system dwells more effectively than the datum.|
 |Concept-3||||
 ||Appearance|++|The usage of 3D printing for casing makes the system look more attractive and real.|
-||Power consumption|-|Having 6 blades, it can dig into the ground way more efficiently than the datum.|
-||Cost|0|It's comparatively unsafe as we are using AC power with an DC adapter. |
-||Durability|0|It's quite durable as it has 6 legs that move continuously which makes it quite stable.|
-||Dwelling Capacity|+|6 DC motors contribute to the high cost of the machine.|
+||power consumption|-|The system uses 4 servo motors and 1 stepper motor where the datum design uses 4 servo motors. hence power consumption is more for this design system.|
+||cost|0|Both the design have an equal cost estimate. |
+||Durability|0|Both are equally durable.|
+||Dwelling Capacity|+|6 DC motors contribut.|
 |Concept-4||||
 ||Appearance|-|There is no proper casing for the concept 4 which does not make it attractive|
 ||Power consumption|+|Due to less weight of the system, it consumes less power as compared to the datum which is heavier.|
