@@ -49,27 +49,27 @@
 |Concept|Objectives|Score Given|Justification|
 |------------|----------|-----------|-------------|
 |Concept-1||||
-||appearnce|datum||
-||power consumption|datum||
-||cost|datum||
+||Appearance|datum||
+||Power consumption|datum||
+||Cost|datum||
 ||Durability|datum||
 ||dwelling capacity|datum|
 |Concept-2||||
-||appearance|-|The usage of many no. of pistons makes the sysstem looks clumpsy.|
-||power consumption|++|The hydraluic piston needs a huge power back which is not efficient.|
-||cost|--|The cost of hydraulic/pneumatic pistons is high.|
+||Appearance|-|The usage of many no. of pistons makes the system looks clumsy.|
+||Power consumption|++|The hydraulic piston needs a huge power back which is not efficient.|
+||Cost|--|The cost of hydraulic/pneumatic pistons is high.|
 ||Durability|+|The usage of pistons though being costly is reliable for s longer time.|
-||dwelling capacity|+|The piston system dwells more effectively than the datum.|
+||Dwelling capacity|+|The piston system dwells more effectively than the datum.|
 |Concept-3||||
-||appearance|++|The usage of 3D printing for casing makes the system look more attractive and real.|
-||power consumption|-|Having 6 blades, it can dig into the ground way more efficiently than the datum.|
-||cost|0|It's comparatively unsafe as we are using AC power with an DC adapter. |
+||Appearance|++|The usage of 3D printing for casing makes the system look more attractive and real.|
+||Power consumption|-|Having 6 blades, it can dig into the ground way more efficiently than the datum.|
+||Cost|0|It's comparatively unsafe as we are using AC power with an DC adapter. |
 ||Durability|0|It's quite durable as it has 6 legs that move continuously which makes it quite stable.|
 ||Dwelling Capacity|+|6 DC motors contribute to the high cost of the machine.|
 |Concept-4||||
-||appearance|-|There is no proper casing for the concept 4 which does not make it attractive|
-||power consumption|+|Due to less weight of the system, it consumes less power as compared to the datum which is heavier.|
-||cost|+|The datum uses 3D printing for casing which makes it costlier than the concept 4.|
+||Appearance|-|There is no proper casing for the concept 4 which does not make it attractive|
+||Power consumption|+|Due to less weight of the system, it consumes less power as compared to the datum which is heavier.|
+||Cost|+|The datum uses 3D printing for casing which makes it costlier than the concept 4.|
 ||Durability|0|Both the systems are equally durable.|
 ||Dwelling Capacity|-|The penetration capability of the concept 4 is lesser than that of the datum.|
 
