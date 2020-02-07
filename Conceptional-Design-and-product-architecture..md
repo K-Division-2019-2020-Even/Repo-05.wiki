@@ -53,15 +53,15 @@
 ||power consumption|datum||
 ||cost|datum||
 ||Durability|datum||
-||dwelling capacity|datum||
+||dwelling capacity|datum|
 |Concept-2||||
 ||appearance|-|The usage of many no. of pistons makes the sysstem looks clumpsy.|
 ||power consumption|++|The hydraluic piston needs a huge power back which is not efficient.|
 ||cost|--|The cost of hydraulic/pneumatic pistons is high.|
-||Durability|+|It will wit.|
-||dwelling capacity|+|High torque servo motors are needed which cost a lot more than normal servo motors.|
+||Durability|+|The usage of pistons though being costly is reliable for s longer time.|
+||dwelling capacity|+|The piston system dwells more effectively than the datum.|
 |Concept-3||||
-||appearance|++|Same efforts in making as the datum.|
+||appearance|++|The usage of 3D printing for casing makes the system look more attractive and real.|
 ||power consumption|-|Having 6 blades, it can dig into the ground way more efficiently than the datum.|
 ||cost|0|It's comparatively unsafe as we are using AC power with an DC adapter. |
 ||Durability|0|It's quite durable as it has 6 legs that move continuously which makes it quite stable.|
