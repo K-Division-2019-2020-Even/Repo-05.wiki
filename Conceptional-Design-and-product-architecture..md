@@ -31,7 +31,7 @@
 |---------|---------|
 |Appearance|5|
 |Power consumption|6|
-|Post|3|
+|Cost|3|
 |Durability|4|
 |Dwelling capacity|8|
 ### 2.6.2 Pugh Chart
@@ -56,16 +56,16 @@
 ||dwelling capacity|datum|
 |Concept-2||||
 ||Appearance|-|The usage of many no. of pistons makes the system looks clumsy.|
-||Power consumption|++|The hydraulic piston needs a huge power back which is not efficient.|
+||Power consumption|--|The hydraulic piston needs a huge power back which is not efficient.|
 ||Cost|--|The cost of hydraulic/pneumatic pistons is high.|
-||Durability|+|The usage of pistons though being costly is reliable for s longer time.|
+||Durability|+|The usage of pistons though being costly is reliable for a longer time.|
 ||Dwelling capacity|+|The piston system dwells more effectively than the datum.|
 |Concept-3||||
 ||Appearance|++|The usage of 3D printing for casing makes the system look more attractive and real.|
 ||power consumption|-|The system uses 4 servo motors and 1 stepper motor where the datum design uses 4 servo motors. hence power consumption is more for this design system.|
 ||cost|0|Both the design have an equal cost estimate. |
 ||Durability|0|Both are equally durable.|
-||Dwelling Capacity|+|The distance between the ground and the system is more in the datum compared to the concept 3 design and hence design 3 dwells more easily.|
+||Dwelling Capacity|++|The distance between the ground and the system is more in the datum compared to the concept 3 design and hence design 3 dwells more easily.|
 |Concept-4||||
 ||Appearance|-|There is no proper casing for the concept 4 which does not make it attractive|
 ||Power consumption|+|Due to less weight of the system, it consumes less power as compared to the datum which is heavier.|
