@@ -7,20 +7,31 @@
 |4.|Sense the inputs given|
 |5.|Penetrating its body into the sand|
 |6.|Dwelling in sand|
-
-# 2.2 Function tree-
-
-![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/function%20chart.jpg)
-
-# 2.3 Function clustering-
-
-![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/function%20cluster.jpg)
-
-# 2.4 Morphological chart-
-
-![](https://github.com/K-Division-2019-2020-Even/Repo-05/blob/master/2020-02-07%20(2).jpg)
-
-
+## 2.5 Concept Generation
+### 2.5.1 Concept-1
+### 2.5.2 Concept-2
+### 2.5.3 Concept-3
+### 2.5.4 Concept-4
+## 2.6 Concept selection
+### 2.6.1 Weightage to Objective
+|Objective|Weightage|
+|---------|---------|
+|appearance|5|
+|power consumption|6|
+|cost|3|
+|Durability|4|
+|dwelling capacity|8|
+### 2.6.2 Pugh Chart
+|Objective|Concept-1|Concept-2|Concept-3|Concept-4|
+|---------|---------|---------|---------|---------|
+|appearance|Datum|-|++|-|
+|power consumption|Datum|--|-|+|
+|cost|Datum|--|0|+|
+|Durability|Datum|+|0|0|
+|dwelling capacity|Datum|+|++|-|
+|+score|0|12|26|9|
+|-score|0|-23|-6|-10|
+|Total|0|-11|+20|-1|
 
 
 
