@@ -45,6 +45,33 @@
 |+Score|0|12|26|9|
 |-Score|0|-23|-6|-10|
 |Total|0|-11|+20|-1|
+### 2.6.3 Justification
+|Concept|Objectives|Score Given|Justification|
+|------------|----------|-----------|-------------|
+|Concept-1||||
+||appearnce|datum||
+||power consumption|datum||
+||cost|datum||
+||Durability|datum||
+||dwelling capacity|datum||
+|Concept-2||||
+||appearance|-|The usage of many no. of pistons makes the sysstem looks clumpsy.|
+||power consumption|++|The hydraluic piston needs a huge power back which is not efficient.|
+||cost|--|The cost of hydraulic/pneumatic pistons is high.|
+||Durability|+|It will wit.|
+||dwelling capacity|+|High torque servo motors are needed which cost a lot more than normal servo motors.|
+|Concept-3||||
+||appearance|++|Same efforts in making as the datum.|
+||power consumption|-|Having 6 blades, it can dig into the ground way more efficiently than the datum.|
+||cost|0|It's comparatively unsafe as we are using AC power with an DC adapter. |
+||Durability|0|It's quite durable as it has 6 legs that move continuously which makes it quite stable.|
+||Dwelling Capacity|+|6 DC motors contribute to the high cost of the machine.|
+|Concept-4||||
+||appearance|-||
+||power consumption|+||
+||cost|+||
+||Durability|0||
+||Dwelling Capacity|-||
 
 
 
