@@ -7,6 +7,10 @@
 |4.|Sense the inputs given|
 |5.|Penetrating its body into the sand|
 |6.|Dwelling in sand|
+
+#2.2 Function Chart-
+
+
 ## 2.5 Concept Generation
 ### 2.5.1 Concept-1
 ### 2.5.2 Concept-2
