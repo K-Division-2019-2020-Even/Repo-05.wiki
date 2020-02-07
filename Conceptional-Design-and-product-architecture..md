@@ -8,3 +8,6 @@
 |5.|Penetrating its body into the sand|
 |6.|Dwelling in sand|
 
+#2.2 Function tree-
+
+
