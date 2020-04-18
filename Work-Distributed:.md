@@ -19,7 +19,7 @@
 
 ->Constructing 3-D model of different parts.
 
-->Arduino Coding for final system & managing orientaion of Sub-systems with final system.
+->Arduino Coding for final system & managing orientation of Sub-systems with final system.
 
 ->Circuit diagram for the subsystem.
 
