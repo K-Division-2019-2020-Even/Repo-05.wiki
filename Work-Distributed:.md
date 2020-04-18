@@ -9,6 +9,8 @@
 
 ->Building Mobile Application for giving commands to the system.
 
+->Circuit diagram for the final system.
+
 ## Venkatesh K:
 
 ->Collection of Primary Information about the system.
