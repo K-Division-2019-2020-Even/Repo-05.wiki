@@ -17,14 +17,26 @@
 
 ->Constructing 3-D model of different parts.
 
-->Arduino Coding for the whole system.
+->Arduino Coding for the whole system & managing orientaion of Sub-systems with final system.
 
 ## Sheetal Puranikmath:
+
 ->Collection of Primary Information about the system.
 
 ->Selection of final design by Pugchart.
 
 ->Constructing 3-D model of different parts.
 
-->Management of GitHub updation initial stages of system building.
+->Arduino Coding for sub-system.
 
+->GitHub updation at initial stages (since all other accounts were flagged).
+
+## Sunita V K:-
+
+->Collection of Primary Information about the system.
+
+->Selection of final design by Pugchart.
+
+->Constructing 3-D model of different parts.
+
+->Arduino Coding for sub-system.
