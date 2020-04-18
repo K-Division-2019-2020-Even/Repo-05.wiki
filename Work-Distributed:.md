@@ -39,7 +39,7 @@
 
 ->Collection of Primary Information about the system.
 
-->Architecture of all four designs.
+->Architecture of designs.
 
 ->Selection of final design by Pugchart.
 
