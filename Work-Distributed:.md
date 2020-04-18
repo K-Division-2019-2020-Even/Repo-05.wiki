@@ -19,6 +19,8 @@
 
 ->Arduino Coding for the whole system & managing orientaion of Sub-systems with final system.
 
+->Circuit diagram for the subsystem.
+
 ## Sheetal Puranikmath:
 
 ->Collection of Primary Information about the system.
@@ -31,12 +33,18 @@
 
 ->GitHub updation at initial stages (since all other accounts were flagged).
 
+->Circuit diagram for the subsystem.
+
 ## Sunita V K:-
 
 ->Collection of Primary Information about the system.
+
+->Architecture of all four designs.
 
 ->Selection of final design by Pugchart.
 
 ->Constructing 3-D model of different parts.
 
-->Arduino Coding for sub-system.
+->Arduino Coding for sub-system and whole subsystem.
+
+->Circuit diagram for the subsystem.
