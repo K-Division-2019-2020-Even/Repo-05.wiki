@@ -45,6 +45,6 @@
 
 ->Constructing 3-D model of different parts.
 
-->Arduino Coding for sub-system and whole subsystem.
+->Arduino Coding for sub-system.
 
 ->Circuit diagram for the subsystem.
